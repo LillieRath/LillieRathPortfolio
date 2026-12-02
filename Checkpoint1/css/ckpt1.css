@@ -11,13 +11,14 @@ for now, you can leave these alone */
 go ahead and play with these, can you get the colors to change? What do you notice?
  */
 
+ 
  h1{
-    font-size: 48pt;
+    font-size: 3.32em;
     color: #380817;
     text-align:center;
-    border: dotted 5pt #26241C;
+    border: dotted 6px #26241C;
     background-color:#87646d;
-    padding: 10pt;
+    padding: 13px;
      position:absolute;
      top: 20px;
      right: 5px;
@@ -32,21 +33,12 @@ body {
    background-repeat: no-repeat;
    background-attachment: fixed;
 }
-section {
-    background-color:#8a7750;
-    border:dotted 5pt #26241c;
-    padding:10px 20px;
-     margin: 320px;
-   margin-right: 200px;
-   margin-left:200px;
-}
-
 nav{
-    font-size:14pt;
-      background-color:#380817;
-     border: dotted 5pt #8a7750;
-     padding: 13pt;
-     margin:13pt;
+    font-size:1.125em;
+     background-color:#380817;
+     border: dotted 6px #8a7750;
+     padding: 17px;
+     margin:17px;
      position:absolute;
      top: 200px;
      right:5px;
@@ -54,10 +46,11 @@ nav{
      display: flex;
      align-items: flex-start;
 }
+
 a {
     color:black;
-    padding: 13pt;
-    margin: 13pt;
+    padding: 17px;
+    margin: 17px;
 }
 
  .btn-link {
@@ -73,4 +66,13 @@ a {
 .btn-link:hover{
     background-color: #8a7750;
     transform:translate(0.25s);
+}
+
+section {
+    background-color:#8a7750;
+    border:dotted 5pt #26241c;
+    padding:10px 20px;
+     margin: 320px;
+   margin-right: 200px;
+   margin-left:200px;
 }
